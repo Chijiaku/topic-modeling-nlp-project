@@ -1,0 +1,37 @@
+[
+  {
+    "domain": "news article",
+    "sample": "space_mission",
+    "expected_topic_hint": "sci.space",
+    "predicted_topic": "sci.space",
+    "confidence": 0.5783
+  },
+  {
+    "domain": "academic abstract",
+    "sample": "medical_trial",
+    "expected_topic_hint": "sci.med",
+    "predicted_topic": "sci.med",
+    "confidence": 0.3484
+  },
+  {
+    "domain": "social media post",
+    "sample": "gpu_driver_rant",
+    "expected_topic_hint": "comp.graphics",
+    "predicted_topic": "comp.sys.ibm.pc.hardware",
+    "confidence": 0.1221
+  },
+  {
+    "domain": "social media post",
+    "sample": "crypto_tweet",
+    "expected_topic_hint": "sci.crypt",
+    "predicted_topic": "sci.crypt",
+    "confidence": 0.2249
+  },
+  {
+    "domain": "news article",
+    "sample": "politics_budget",
+    "expected_topic_hint": "talk.politics.misc",
+    "predicted_topic": "sci.space",
+    "confidence": 0.0848
+  }
+]
