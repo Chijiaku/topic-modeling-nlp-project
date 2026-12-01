@@ -132,4 +132,4 @@ accuracy on the same distribution.
 - Schröder, C., Müller, L., Niekler, A., & Potthast, M. (2021). Small-Text: Active Learning for Text Classification in Python.
 - Schulman, A. & Barbosa, S. (2018). Text Genre Classification Using only Parts of Speech. *CSCI 2018*.
 
-Repository: `https://github.com/Chijiaku/topic-modeling-nlp-project` (not published yet; local repo prepared under that name)
+Repository: https://github.com/Chijiaku/topic-modeling-nlp-project
